@@ -1,0 +1,10 @@
+{
+  "id": "velocity_economy",
+  "name": "Velocity_Economy",
+  "version": "${version}",
+  "main": "dev.endless.v4.velocity_Economy.Main",
+  "description": "Economy proxy for Chunkverse",
+  "authors": [
+    "Endless v4"
+  ]
+}
